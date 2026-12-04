@@ -280,3 +280,11 @@
 - 2026-11-05 · homingo._ · story · download: 1,000+ listings. One search away. · number · scheduled 08:22
 - 2026-11-05 · homingo.verse · story · space: 13 years ago today, India left for Mars. · payoff · scheduled 08:47
 - 2026-11-05 · homingo.hackdays · story · track-spotlight: Prompt in. Real users out. · payoff · NOT scheduled: account still needs reconnecting (INSTAGRAM_ACCOUNT_INACTIVE); image ready at bb905a0
+- 2026-12-04 · homingo.hackdays · story1 · timeline: timeline: Edition 01 submissions open today, window 4-6 Dec; required public Git · announcement · b2272107-8b72-4f3b-aa05-9918e4d95772 (late catch-up 18:10)
+- 2026-12-04 · surgelabs_ · story1 · explainer: explainer: JavaScript var vs let in loop callbacks; var is one variable for the  · paradox · 98452c60-a7de-4ed3-90f4-ca0676b238e9 (late catch-up 18:10)
+- 2026-12-04 · homingo._ · story1 · sell: Let it go: the lamp that has spent enough time in the dark; let someone switch i · wit · a83f41f5-a3d5-4ff7-9ab3-f9b70bdc2d16 (late catch-up 18:15)
+- 2026-12-04 · homingo.verse · story1 · space: on this day: 4 Dec 1996 NASA's Mars Pathfinder launched from Cape Canaveral carr · payoff · fb15f441-07d2-4a60-b4c1-37943a648808 (late catch-up 18:15)
+- 2026-12-04 · homingo.hackdays · story2 · builder-tip: builder tip: a todo.md checklist for recording the submission demo video (script · command · f18ca3b2-b845-4f84-909c-378e5845504d
+- 2026-12-04 · surgelabs_ · story2 · hackdays-promo: Hack Days promotion: Edition 01 submissions open 4-6 Dec (public GitHub repo + s · announcement · 916e84e6-b3a3-47da-a25c-37e74aa765ca
+- 2026-12-04 · homingo._ · story2 · app: product hero: rooms, flats and PGs in Lucknow, see a listing then chat or call t · payoff · 75be84b0-e7b0-4bc2-bbf5-ba6b58904624
+- 2026-12-04 · homingo.verse · story2 · word-origin: word origin: pyjamas comes from Hindi pajama (loose trousers), from Persian pa ' · paradox · 7ab88365-8b52-4a43-87f2-6483f4ea9731
